@@ -1,0 +1,17 @@
+{
+	"name": "LS_Onperem_file_Services",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "FileServer",
+		"typeProperties": {
+			"host": "C:\\surajFiles",
+			"userId": "desktop-2ldfd63\\suraj",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJmYzc0MzkwYy00YzdlLTQwMDQtYmYyYS0wMTJiODBhYTAwMGMiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "AdfSelfHosted",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

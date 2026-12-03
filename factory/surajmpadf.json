@@ -1,0 +1,16 @@
+{
+	"name": "surajmpadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "69c0c31e-b40d-485e-8393-d4e214f7152f",
+		"tenantId": "1aa7aef0-9a96-404d-95a9-b60ace493d45"
+	}
+}

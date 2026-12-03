@@ -1,0 +1,6 @@
+{
+	"name": "AdfSelfHosted",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}
