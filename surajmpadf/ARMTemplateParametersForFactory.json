@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "surajmpadf"
+		},
+		"LS_ADLS_storage_accountKey": {
+			"value": ""
+		},
+		"LS_Onperem_file_Services_password": {
+			"value": ""
+		},
+		"LS_sql_SOurce_password": {
+			"value": ""
+		},
+		"LS_ADLS_storage_properties_typeProperties_url": {
+			"value": "https://adfsurajsotrage.dfs.core.windows.net/"
+		},
+		"LS_Onperem_file_Services_properties_typeProperties_host": {
+			"value": "C:\\surajFiles"
+		},
+		"LS_Onperem_file_Services_properties_typeProperties_userId": {
+			"value": "desktop-2ldfd63\\suraj"
+		},
+		"LS_github_properties_typeProperties_url": {
+			"value": "https://raw.githubusercontent.com/"
+		},
+		"LS_sql_SOurce_properties_typeProperties_server": {
+			"value": "adfproject12.database.windows.net"
+		},
+		"LS_sql_SOurce_properties_typeProperties_database": {
+			"value": "adfprojectdb"
+		},
+		"LS_sql_SOurce_properties_typeProperties_userName": {
+			"value": "adminmain"
+		}
+	}
+}
